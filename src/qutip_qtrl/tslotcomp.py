@@ -278,7 +278,7 @@ class TSlotCompUpdateAll(TimeslotComputer):
                             dyn._prop[k],
                             dyn._prop_grad[k, j],
                         ) = prop_comp._compute_prop_grad(k, j)
-                        if self.log_level <= logging.DEBUG_INTENSE:
+                        if False:#self.log_level <= logging.DEBUG_INTENSE:
                             logger.log(
                                 logging.DEBUG_INTENSE,
                                 "propagator {}:\n{:10.3g}".format(
